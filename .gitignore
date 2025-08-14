@@ -1,5 +1,5 @@
 # Ignore the envJarvis directory
-/envjarvis/
+/venv/
 
 # Ignore contact.csv
 contacts.csv
